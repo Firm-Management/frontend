@@ -7,9 +7,11 @@ import { QUERY_TAGS } from "./queryTags";
 
 const transactionApi = billBookApi.injectEndpoints({
   endpoints: (build) => ({
-    getTransactions: build.query<TransactionsResponse, void>({
-      query: () => ({
-        url: "/transactions",
+    getTransactions: build.query<TransactionsResponse, string | void>({
+      query: (financialYear) => ({
+        url: `/transactions${
+          financialYear ? `?financialYear=${financialYear}` : ""
+        }`,
         method: "GET",
       }),
       providesTags: [QUERY_TAGS.GetTransactions],
@@ -23,13 +25,20 @@ const transactionApi = billBookApi.injectEndpoints({
       providesTags: [QUERY_TAGS.GetTransactions],
     }),
 
-    getTransactionsByFirmId: build.query<TransactionsResponse, number>({
-      query: (id) => ({
-        url: `/transactions/${id}`,
-        method: "GET",
-      }),
+    getTransactionsByFirmId: build.query<
+      TransactionsResponse,
+      { firmId: number; financialYear?: string }
+    >({
+      query: ({ firmId, financialYear }) => {
+        let url = `/transactions/${firmId}`;
+        if (financialYear) {
+          url += `?financialYear=${financialYear}`;
+        }
+        return url;
+      },
       providesTags: [QUERY_TAGS.GetTransactions],
     }),
+
     deleteTransaction: build.mutation<void, number>({
       query: (transactionId) => ({
         url: `/transactions/${transactionId}`,

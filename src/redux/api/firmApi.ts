@@ -6,14 +6,21 @@ import {
 } from "../../types/apiPayloadAndResponseTypes";
 import { billBookApi } from "./bill-book-api";
 import { QUERY_TAGS } from "./queryTags";
-
+export type GetFirmsParams = {
+  financialYear?: string;
+};
 const firmApi = billBookApi.injectEndpoints({
   endpoints: (build) => ({
-    getFirms: build.query<FirmResponse, void>({
-      query: () => ({
-        url: "/firms",
-        method: "GET",
-      }),
+    getFirms: build.query<FirmResponse, GetFirmsParams | void>({
+      query: (params) => {
+        const queryString = params?.financialYear
+          ? `?financialYear=${params.financialYear}`
+          : "";
+        return {
+          url: `/firms${queryString}`,
+          method: "GET",
+        };
+      },
       providesTags: [QUERY_TAGS.GetFirms],
     }),
 

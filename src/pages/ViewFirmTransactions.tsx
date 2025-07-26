@@ -1,7 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { FaCalendarAlt, FaTrash, FaEdit } from "react-icons/fa"; // Icons for actions
 import { formatCurrency } from "../helpers/FormatCurrency";
 import { Modal } from "../components/Modal";
@@ -11,7 +11,7 @@ import {
   useGetTransactionsByFirmIdQuery,
 } from "../redux/api/transactionApi";
 import { toast } from "react-toastify";
-import { formatDate } from "../helpers/FormatDate";
+import { formatDate, getFinancialYearOptions } from "../helpers/FormatDate";
 
 const ViewFirmTransactions = () => {
   const { id } = useParams<{ id: string }>();
@@ -24,6 +24,7 @@ const ViewFirmTransactions = () => {
     maxAmount: "",
     transactionType: "",
     description: "",
+    financialYear: "",
   });
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [selectedTransactionId, setSelectedTransactionId] = useState<
@@ -31,8 +32,13 @@ const ViewFirmTransactions = () => {
   >(null);
   const { data: firm } = useGetFirmByIdQuery(Number(id));
 
-  const { data: transactions } = useGetTransactionsByFirmIdQuery(Number(id));
+  const financialYear = filters.financialYear;
+  const firmId = Number(id);
 
+  const { data: transactions } = useGetTransactionsByFirmIdQuery({
+    firmId,
+    financialYear,
+  });
   const handleOpenDeleteModal = (txid: number) => {
     setSelectedTransactionId(txid);
     setShowDeleteModal(true);
@@ -95,6 +101,13 @@ const ViewFirmTransactions = () => {
       return balance;
     }, 0);
 
+  const calculateTotal = useMemo(() => {
+    return (type: "sale" | "purchase" | "deposit" | "withdrawal") =>
+      transactions?.data
+        .filter((tx) => tx.type === type)
+        .reduce((sum, tx) => sum + Math.abs(tx.amount), 0);
+  }, [transactions?.data]);
+
   const totalCredit = filteredTransactions
     ?.filter((tx) => tx.type === "sale" || tx.type === "withdrawal")
     .reduce((sum, tx) => sum + tx.amount, 0);
@@ -103,7 +116,8 @@ const ViewFirmTransactions = () => {
     ?.filter((tx) => tx.type === "purchase" || tx.type === "deposit")
     .reduce((sum, tx) => sum + tx.amount, 0);
 
-  const balance = calculateBalance();
+  const balance =
+    (calculateBalance() || 0) + (transactions?.lastYearBalance || 0);
 
   const handleExportToPDF = () => {
     if (transactions?.data?.length === 0) {
@@ -235,22 +249,50 @@ const ViewFirmTransactions = () => {
 
       <div className="p-6 bg-gray-50 rounded-lg shadow-md">
         <h2 className="text-2xl font-semibold text-blue-700">Summary</h2>
-        <div className="grid grid-cols-3 gap-6 mt-4">
+        <div className="grid grid-cols-4 gap-6 mt-4">
           <div className="text-center">
-            <p className="font-semibold text-lg">Total Credit</p>
+            <p className="font-semibold text-lg">Opening Bal</p>
             <p className="text-xl text-green-600">
-              {formatCurrency(totalCredit || 0)}
+              {formatCurrency(transactions?.lastYearBalance || 0)}
             </p>
           </div>
-          <div className="text-center">
-            <p className="font-semibold text-lg">Total Debit</p>
-            <p className="text-xl text-red-600">
-              {formatCurrency(totalDebit || 0)}
-            </p>
-          </div>
+          {(calculateTotal("sale") || 0) > (calculateTotal("purchase") || 0) ? (
+            <>
+              <div className="text-center">
+                <p className="font-semibold text-lg">Total Sale</p>
+                <p className="text-xl text-green-600">
+                  {formatCurrency(calculateTotal("sale") || 0)}
+                </p>
+              </div>
+
+              <div className="text-center">
+                <p className="font-semibold text-lg">Total Credit</p>
+                <p className="text-xl text-green-600">
+                  {formatCurrency(calculateTotal("deposit") || 0)}
+                </p>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className="text-center">
+                <p className="font-semibold text-lg">Total Purchase</p>
+                <p className="text-xl text-red-600">
+                  {formatCurrency(calculateTotal("purchase") || 0)}
+                </p>
+              </div>
+
+              <div className="text-center">
+                <p className="font-semibold text-lg">Total Debit</p>
+                <p className="text-xl text-red-600">
+                  {formatCurrency(calculateTotal("withdrawal") || 0)}
+                </p>
+              </div>
+            </>
+          )}
+
           <div className="text-center">
             <p className="font-semibold text-lg">Balance</p>
-            <p className="text-xl">{formatCurrency(balance || 0)}</p>
+            <p className="text-xl">{formatCurrency(balance)}</p>
           </div>
         </div>
       </div>
@@ -318,6 +360,25 @@ const ViewFirmTransactions = () => {
             />
           </div>
           <div className="flex flex-col">
+            <label htmlFor="financialYear" className="text-sm font-medium">
+              Financial Year
+            </label>
+            <select
+              id="financialYear"
+              name="financialYear"
+              value={filters.financialYear}
+              onChange={handleFilterChange}
+              className="mt-1 p-2 w-full border rounded"
+            >
+              {getFinancialYearOptions().map((fy) => (
+                <option key={fy} value={fy}>
+                  {fy}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="flex flex-col">
             <label htmlFor="transactionType" className="text-sm font-medium">
               Transaction Type
             </label>
@@ -373,6 +434,38 @@ const ViewFirmTransactions = () => {
             </tr>
           </thead>
           <tbody>
+            {transactions?.lastYearBalance !== 0 ? (
+              <tr className="border-b hover:bg-gray-50 transition-colors">
+                <td className="p-4"></td>
+                <td className="p-4">Opening Balance</td>
+                <td className="p-4 capitalize">Prev. Balance</td>
+                <td className="p-4 text-green-600">
+                  {transactions?.lastYearBalance &&
+                  transactions?.lastYearBalance > 0
+                    ? formatCurrency(transactions?.lastYearBalance || 0)
+                    : "-"}
+                </td>
+                <td className="p-4 text-red-600">
+                  {transactions?.lastYearBalance &&
+                  transactions?.lastYearBalance < 0
+                    ? formatCurrency(transactions?.lastYearBalance || 0)
+                    : "-"}
+                </td>
+                <td className="p-4">
+                  {formatCurrency(transactions?.lastYearBalance || 0)}
+                </td>
+                <td className="p-4 flex space-x-2">
+                  <button className="text-white bg-red-600 px-4 py-2 rounded-md hover:bg-red-700">
+                    <FaTrash />
+                  </button>
+                  <button className="text-white bg-yellow-600 px-4 py-2 rounded-md hover:bg-yellow-700">
+                    <FaEdit />
+                  </button>
+                </td>
+              </tr>
+            ) : (
+              <></>
+            )}
             {filteredTransactions
               ?.sort(
                 (a, b) =>
@@ -406,7 +499,11 @@ const ViewFirmTransactions = () => {
                       ? formatCurrency(tx.amount)
                       : "-"}
                   </td>
-                  <td className="p-4">{formatCurrency(tx.runningBalance)}</td>
+                  <td className="p-4">
+                    {formatCurrency(
+                      tx.runningBalance + (transactions?.lastYearBalance || 0)
+                    )}
+                  </td>
                   <td className="p-4 flex space-x-2">
                     <button
                       onClick={() => handleOpenDeleteModal(tx.id)}
@@ -430,10 +527,18 @@ const ViewFirmTransactions = () => {
                 Total
               </td>
               <td className="p-4 font-semibold">
-                {formatCurrency(totalCredit || 0)}
+                {formatCurrency(
+                  transactions && transactions.lastYearBalance > 0
+                    ? (totalCredit || 0) + transactions.lastYearBalance
+                    : totalCredit || 0
+                )}
               </td>
               <td className="p-4 font-semibold">
-                {formatCurrency(totalDebit || 0)}
+                {formatCurrency(
+                  transactions && transactions.lastYearBalance <= 0
+                    ? (totalDebit || 0) - transactions.lastYearBalance
+                    : totalDebit || 0
+                )}
               </td>
               <td className="p-4 font-semibold" colSpan={2} />
             </tr>

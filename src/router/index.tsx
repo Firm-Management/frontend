@@ -2,13 +2,12 @@ import { useSelector } from "react-redux";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import React from "react";
 import "react-toastify/dist/ReactToastify.css";
-import Dashboard from "../pages/Dashboard";
 import AllTransactions from "../pages/AllTransactions";
 import AddFirm from "../components/AddFirm";
 import EditFirm from "../components/EditFirm";
 import ViewFirmTransactions from "../pages/ViewFirmTransactions";
 import AddTransaction from "../pages/AddTransaction";
-import FirmList from "../pages/AllFirms";
+import AllFirms from "../pages/AllFirms";
 import EditTransaction from "../pages/EditTransaction";
 import Login from "../pages/Auth/Login";
 import Register from "../pages/Auth/Register";
@@ -34,10 +33,9 @@ const AppRouter = (): React.ReactElement => {
           element={token ? <AppLayout /> : <Navigate to="/login" />}
         >
           <Route path="/" element={<ProtectedRoute />}>
-            <Route path="/" element={<Dashboard />} />
             <Route path="/profile" element={<Profile />} />
             <Route path="/all-transactions" element={<AllTransactions />} />
-            <Route path="/all-firms" element={<FirmList />} />
+            <Route path="/" element={<AllFirms />} />
             <Route path="/firm/add-firm" element={<AddFirm />} />
             <Route path="/firm/edit-firm/:id" element={<EditFirm />} />
             <Route path="/firm/:id" element={<ViewFirmTransactions />} />

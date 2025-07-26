@@ -76,6 +76,8 @@ export interface Firm {
 export interface TransactionsResponse {
   data: Transaction[];
   message: string;
+  financialYear: string;
+  lastYearBalance: number;
 }
 
 export interface Transaction {
