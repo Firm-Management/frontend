@@ -21,6 +21,8 @@ const Header = () => {
     { to: "/", label: "Dashboard" },
     { to: "/all-transactions", label: "Transactions" },
     { to: "/profile", label: "Profile" },
+    { to: "/bill", label: "Bill" },
+    { to: "/inventory", label: "Inventory" },
   ];
 
   const renderNavLinks = (extraClass = "") =>

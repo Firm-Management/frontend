@@ -15,6 +15,8 @@ import ProtectedRoute from "../components/ProtectedRoute";
 import Profile from "../pages/Profile";
 import AppLayout from "../layout/AppLayout";
 import { RootState } from "../redux/store";
+import Bill from "../pages/Bill";
+import Inventory from "../pages/Inventory";
 
 const AppRouter = (): React.ReactElement => {
   // Get the user token from the Redux store
@@ -37,6 +39,8 @@ const AppRouter = (): React.ReactElement => {
             <Route path="/all-transactions" element={<AllTransactions />} />
             <Route path="/" element={<AllFirms />} />
             <Route path="/firm/add-firm" element={<AddFirm />} />
+            <Route path="/bill" element={<Bill />} />
+            <Route path="/inventory" element={<Inventory />} />
             <Route path="/firm/edit-firm/:id" element={<EditFirm />} />
             <Route path="/firm/:id" element={<ViewFirmTransactions />} />
             <Route

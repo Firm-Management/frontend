@@ -1,17 +1,41 @@
+// ----------------- AUTH & USER DTOs -----------------
+
+// Request payloads
 export type UserCredentials = {
   email: string;
   password: string;
 };
 
 export interface CreateUser {
-  firmName: string; // Firm name should be a string.
-  gstNumber: string; // GST number should be a string (even if it consists of digits).
-  mobileNumber: string; // Mobile number should be a string to account for formatting, e.g., "+91-1234567890".
-  address: string; // Address should be a string (can be multiline).
-  established: string; // Use a string for the date (ISO format or similar).
-  ownerName: string; // Owner name should be a string.
-  email: string; // Email should be a valid email string.
-  password: string; // Password should be a string.
+  firmName: string;
+  gstNumber: string;
+  mobileNumber: string;
+  address: string;
+  established: string;
+  ownerName: string;
+  email: string;
+  password: string;
+}
+
+export interface UpdateUserDto {
+  firmName?: string;
+  gstNumber?: string;
+  mobileNumber?: string;
+  address?: string;
+  established?: string;
+  ownerName?: string;
+  email?: string;
+  password?: string;
+}
+
+export interface ForgotPasswordDto {
+  email: string;
+}
+
+// Response payloads
+export interface AuthenticationDto {
+  message: string;
+  token: string;
 }
 
 export interface CreateUserDto {
@@ -21,33 +45,39 @@ export interface CreateUserDto {
 }
 
 export interface CreateUserData {
-  id: number;
-  firstname: string;
-  lastname: string;
+  id: string; // Could be UUID
+  firmName: string;
+  gstNumber: string;
+  mobileNumber: string;
+  address: string;
+  established: string;
+  ownerName: string;
   email: string;
-  age: number;
 }
 
-export type AuthenticationDto = {
-  message: string;
-  token: string;
-};
+export interface UserDto {
+  userId: string;
+  firmName: string;
+  gstNumber: string;
+  mobileNumber: string;
+  address: string;
+  established: string;
+  ownerName: string;
+  email: string;
+  createdAt: string;
+  updatedAt: string;
+}
 
-export type ApiGenricResponseType<T> = {
+// Generic API wrapper
+export type ApiGenericResponseType<T> = {
   data: T;
+  message: string;
 };
 
+// Optional type helper
 export type Optional<T> = T | undefined;
 
-export interface FirmResponse {
-  data: Firm[];
-  message: string;
-}
-
-export interface FirmByIdResponse {
-  data: Firm;
-  message: string;
-}
+// ----------------- FIRM & TRANSACTION DTOs -----------------
 
 export interface Firm {
   _id: string;
@@ -58,7 +88,7 @@ export interface Firm {
   address: string;
   website: string;
   industry: string;
-  establishedYear: null;
+  establishedYear: number | null;
   gstNumber: string;
   status: string;
   balance: number;
@@ -68,31 +98,19 @@ export interface Firm {
   totalSale: number;
   totalWithdraw: number;
   owner: string;
-  createdAt: Date;
-  updatedAt: Date;
+  createdAt: string;
+  updatedAt: string;
   __v: number;
 }
 
-export interface TransactionsResponse {
-  data: Transaction[];
+export interface FirmResponse {
+  data: Firm[];
   message: string;
-  financialYear: string;
-  lastYearBalance: number;
 }
 
-export interface Transaction {
-  _id: string;
-  id: number;
-  userId: string;
-  firmId: string;
-  amount: number;
-  type: string;
-  description: string;
-  date: Date;
-  createdAt: Date;
-  updatedAt: Date;
-  __v: number;
-  firmDetails: Firm;
+export interface FirmByIdResponse {
+  data: Firm;
+  message: string;
 }
 
 export interface FirmRequest {
@@ -110,4 +128,26 @@ export interface FirmRequest {
 export interface AddFirmResponse {
   firm: Firm;
   message: string;
+}
+
+export interface Transaction {
+  _id: string;
+  id: number;
+  userId: string;
+  firmId: string;
+  amount: number;
+  type: string;
+  description: string;
+  date: Date;
+  createdAt: string;
+  updatedAt: string;
+  __v: number;
+  firmDetails: Firm;
+}
+
+export interface TransactionsResponse {
+  data: Transaction[];
+  message: string;
+  financialYear: string;
+  lastYearBalance: number;
 }

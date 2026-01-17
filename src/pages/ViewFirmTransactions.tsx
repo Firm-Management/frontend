@@ -120,7 +120,7 @@ const ViewFirmTransactions = () => {
     (calculateBalance() || 0) + (transactions?.lastYearBalance || 0);
 
   const handleExportToPDF = () => {
-    if (transactions?.data?.length === 0) {
+    if (filteredTransactions?.length === 0) {
       alert("No transactions to export!");
       return;
     }
@@ -163,7 +163,7 @@ const ViewFirmTransactions = () => {
 
     let runningBalance = 0;
 
-    const tableData = transactions?.data?.map((tx) => {
+    const tableData = filteredTransactions?.map((tx) => {
       runningBalance +=
         tx.type === "purchase" || tx.type === "deposit"
           ? -tx.amount

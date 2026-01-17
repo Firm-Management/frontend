@@ -20,6 +20,7 @@ import {
   CategoryScale,
   LinearScale,
 } from "chart.js";
+import ExportFirmsPDF from "../components/ExportFirmsPDF";
 
 ChartJS.register(
   ArcElement,
@@ -52,6 +53,12 @@ const AllFirms = () => {
   const [searchQuery] = useState("");
   const [selectedFirmId, setSelectedFirmId] = useState<number | null>(null);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
+
+  // NEW state for month & type selection
+  const [selectedMonthIndex, setSelectedMonthIndex] = useState<number | null>(
+    null
+  );
+  const [selectedType, setSelectedType] = useState<string | null>(null);
 
   const [deleteFirm] = useDeleteFirmMutation();
   const { data: firms, isLoading } = useGetFirmsQuery({
@@ -203,6 +210,42 @@ const AllFirms = () => {
     ],
   };
 
+  // Chart click handler
+  const chartOptions = {
+    responsive: true,
+    onClick: (_: any, elements: any[]) => {
+      if (elements.length > 0) {
+        const { datasetIndex, index } = elements[0];
+        const type = datasetIndex === 0 ? "sale" : "purchase"; // dataset 0 = sales, 1 = purchases
+        setSelectedMonthIndex(index);
+        setSelectedType(type);
+      }
+    },
+  };
+
+  // Transactions for selected month+type
+  const transactionsForSelectedMonth = useMemo(() => {
+    if (selectedMonthIndex === null || !selectedType) return [];
+    return (
+      transactions?.data.filter((tx) => {
+        const date = new Date(tx.date);
+        const idx = getMonthIndex(date);
+        return (
+          idx === selectedMonthIndex &&
+          tx.type === selectedType &&
+          date >= startDate &&
+          date <= endDate
+        );
+      }) ?? []
+    );
+  }, [
+    transactions?.data,
+    selectedMonthIndex,
+    selectedType,
+    startDate,
+    endDate,
+  ]);
+
   if (isLoading) return <div className="spinner">Loading...</div>;
 
   return (
@@ -215,6 +258,13 @@ const AllFirms = () => {
         >
           Add Firm
         </Link>
+      </div>
+      <div className="flex gap-2">
+        <ExportFirmsPDF
+          summary={summary}
+          filters={filters}
+          sortedFirms={sortedFirms}
+        />
       </div>
 
       <div className="flex justify-between items-center mb-4">
@@ -278,10 +328,9 @@ const AllFirms = () => {
         <h3 className="text-lg font-medium text-gray-800 mb-4">
           Monthly Sales vs Purchases
         </h3>
-        <Bar data={chartData} options={{ responsive: true }} />
+        <Bar data={chartData} options={chartOptions} />
       </div>
 
-      {/* Table */}
       <table className="table-auto w-full bg-gray-50 rounded shadow">
         <thead>
           <tr className="bg-teal-600 text-white">
@@ -351,6 +400,18 @@ const AllFirms = () => {
           onConfirm={() => handleDelete(selectedFirmId)}
           onCancel={handleCloseDeleteModal}
         />
+      )}
+      {selectedMonthIndex !== null && selectedType && (
+        <Modal
+          title={`Transactions - ${selectedType.toUpperCase()} (${
+            monthLabels[selectedMonthIndex]
+          })`}
+          onCancel={() => {
+            setSelectedMonthIndex(null);
+            setSelectedType(null);
+          }}
+          transactions={transactionsForSelectedMonth}
+        ></Modal>
       )}
     </div>
   );
