@@ -34,10 +34,23 @@ export default function BillPage() {
   const { data, isLoading, isError } = useGetInventoryQuery();
   const allItems: Item[] = data?.data || [];
 
+  const createEmptyRow = (): BillItem => ({
+    articleNo: "",
+    quantity: 0,
+    dispatchedQty: 0,
+    pendingQty: 0,
+    type: "",
+    price: 0,
+  });
+
   const [billItems, setBillItems] = useState<BillItem[]>(() =>
-    blb.map((i) => ({
-      ...i,
-      pendingQty: i.quantity - i.dispatchedQty,
+    blb.map((item) => ({
+      articleNo: item.articleNo,
+      quantity: item.quantity,
+      dispatchedQty: item.dispatchedQty,
+      pendingQty: item.quantity - item.dispatchedQty,
+      type: item.type ?? "",
+      price: item.price,
     }))
   );
 
@@ -60,11 +73,11 @@ export default function BillPage() {
       prev.map((it, i) =>
         i === index
           ? {
-              ...it,
-              articleNo: selected.articleNo,
-              price: selected.price,
-              type: selected.type || "",
-            }
+            ...it,
+            articleNo: selected.articleNo,
+            price: selected.price,
+            type: selected.type || "",
+          }
           : it
       )
     );
@@ -101,14 +114,10 @@ export default function BillPage() {
   };
 
   const addRow = () => {
-    // setBillItems((prev) => [
-    //   ...prev,
-    //   { articleNo: "", quantity: 0, type: "", price: 0 },
-    // ]);
+    setBillItems((prev) => [...prev, createEmptyRow()]);
 
     setTimeout(() => {
-      const lastIndex = billItems.length;
-      articleRefs.current[lastIndex]?.focus();
+      articleRefs.current[billItems.length]?.focus();
     }, 0);
   };
 
@@ -128,163 +137,99 @@ export default function BillPage() {
 
   const handlePrint = () => {
     const doc = new jsPDF();
-    doc.setFontSize(18);
-    doc.setFont("helvetica", "bold");
-    // doc.text("Hari Om Enterprises", 14, 20);
 
-    // doc.setFontSize(11);
-    // doc.setFont("helvetica", "normal");
-    // doc.text("Bharat Nagar, Sirsa", 14, 26);
-    // doc.text(
-    //   "Phone: +91 98173 65133 | Email: HariOmEnterprises@gmail.com",
-    //   14,
-    //   32
-    // );
-    // doc.setDrawColor(0);
-    // doc.setLineWidth(0.5);
-    // doc.line(14, 36, 196, 36);
-
-    // doc.setFontSize(14);
-    // doc.setFont("helvetica", "bold");
-    // doc.text("Invoice / Bill", 14, 46);
-
-    // doc.setFontSize(12);
-    // doc.setFont("helvetica", "normal");
-    // doc.text(`Bill No: ${billNo}`, 14, 54);
-    // doc.text(`Date: ${billDate}`, 14, 62);
-    // doc.text(`Bill To: ${billTo}`, 14, 70);
-
-    // autoTable(doc, {
-    //   startY: 80,
-    //   head: [["S.No", "Article No", "Quantity", "Type", "Price", "Total"]],
-    //   body: [...billItems]
-    //     .sort((a, b) => {
-    //       if (!sortKey || !sortOrder) return 0;
-    //       if (sortKey === "price") {
-    //         return sortOrder === "asc" ? a.price - b.price : b.price - a.price;
-    //       }
-    //       if (sortKey === "articleNo") {
-    //         return sortOrder === "asc"
-    //           ? a.articleNo.localeCompare(b.articleNo)
-    //           : b.articleNo.localeCompare(a.articleNo);
-    //       }
-    //       return 0;
-    //     })
-    //     .map((item, index) => [
-    //       index + 1,
-    //       item.articleNo,
-    //       item.quantity,
-    //       item.type,
-    //       `Rs ${item.price}`,
-    //       `Rs ${item.price * item.quantity}`,
-    //     ]),
-    //   theme: "grid",
-    //   headStyles: { fillColor: [220, 220, 220] },
-    // });
-    // autoTable(doc, {
-    //   // startY: 80,
-    //   head: [
-    //     ["S.No", "Article No", "Total Order", "Dispatched", "Pending", "Price"],
-    //   ],
-    //   body: [...billItems]
-    //     .sort((a, b) => {
-    //       if (!sortKey || !sortOrder) return 0;
-    //       if (sortKey === "price") {
-    //         return sortOrder === "asc" ? a.price - b.price : b.price - a.price;
-    //       }
-    //       if (sortKey === "articleNo") {
-    //         return sortOrder === "asc"
-    //           ? a.articleNo.localeCompare(b.articleNo)
-    //           : b.articleNo.localeCompare(a.articleNo);
-    //       }
-    //       return 0;
-    //     })
-    //     .map((item, index) => [
-    //       index + 1,
-    //       item.articleNo,
-    //       item.quantity,
-    //       item.dispatchedQty,
-    //       item.pendingQty,
-    //       `Rs ${item.price}`,
-    //     ]),
-    //   theme: "grid",
-    //   headStyles: { fillColor: [220, 220, 220] },
-    // });
-    // calculate totals
     const totalQuantity = billItems.reduce(
       (sum, item) => sum + item.quantity,
       0
     );
-    const totalDispatched = billItems.reduce(
-      (sum, item) => sum + item.dispatchedQty,
-      0
-    );
-    const totalPending = billItems.reduce(
-      (sum, item) => sum + item.pendingQty,
-      0
-    );
 
-    // prepare sorted body rows
+    // Title
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(18);
+    // doc.text(billNo || "Better Life Bangles", 50, 5, {
+    //   align: "center",
+    // });
+
+    // Prepare sorted body rows
     const sortedBody = [...billItems]
       .sort((a, b) => {
         if (!sortKey || !sortOrder) return 0;
+
         if (sortKey === "price") {
-          return sortOrder === "asc" ? a.price - b.price : b.price - a.price;
+          return sortOrder === "asc"
+            ? a.price - b.price
+            : b.price - a.price;
         }
+
         if (sortKey === "articleNo") {
           return sortOrder === "asc"
             ? a.articleNo.localeCompare(b.articleNo)
             : b.articleNo.localeCompare(a.articleNo);
         }
+
         return 0;
       })
       .map((item, index) => [
         index + 1,
         item.articleNo,
-        item.quantity,
-        item.dispatchedQty,
-        item.pendingQty,
         `Rs ${item.price}`,
+        item.quantity,
       ]);
 
-    // add totals row at bottom
+    // Total row
     sortedBody.push([
-      // @ts-ignore
       {
         content: "Total",
         colSpan: 2,
-        styles: { halign: "center", fontStyle: "bold" },
-      },
-      totalQuantity,
-      totalDispatched,
-      totalPending,
-      "", // empty for price column
+        styles: {
+          halign: "center",
+          fontStyle: "bold",
+        },
+      } as any,
+      {
+        content: "",
+        styles: {
+          fontStyle: "bold",
+        },
+      } as any,
+      {
+        content: totalQuantity.toString(),
+        styles: {
+          fontStyle: "bold",
+        },
+      } as any,
     ]);
 
-    // generate table
+    // Table
     autoTable(doc, {
-      head: [
-        ["S.No", "Article No", "Total Order", "Dispatched", "Pending", "Price"],
-      ],
+      startY: 15,
+      head: [["S.No", "Article No", "Price", "Quantity"]],
       body: sortedBody,
       theme: "grid",
-      headStyles: { fillColor: [220, 220, 220] },
+      styles: {
+        font: "helvetica",
+        fontStyle: "bold", // Makes entire table bold
+        fontSize: 12,
+        textColor: [0, 0, 0],
+        lineColor: [0, 0, 0],
+        lineWidth: 0.2,
+        halign: "center",
+        valign: "middle",
+      },
+      headStyles: {
+        fillColor: [220, 220, 220],
+        textColor: [0, 0, 0],
+        fontStyle: "bold",
+        fontSize: 12,
+        halign: "center",
+      },
+      bodyStyles: {
+        fontStyle: "bold",
+        fontSize: 12,
+      },
     });
 
-    // const finalY = (doc as any).lastAutoTable.finalY + 10;
-    // doc.setFontSize(12);
-    // doc.text(`Subtotal: Rs ${totalAmount}`, 14, finalY);
-    // doc.text(`Discount: - Rs ${discountAmount}`, 14, finalY + 8);
-    // doc.text(`After Discount: Rs ${afterDiscount}`, 14, finalY + 16);
-    // doc.text(`Transport: + Rs ${transport}`, 14, finalY + 24);
-    // doc.text(`GST: + Rs ${gstAmount}`, 14, finalY + 32);
-
-    // doc.setFontSize(14);
-    // doc.setTextColor(0, 0, 200);
-    // doc.setFont("helvetica", "bold");
-    // doc.text(`Final Amount: Rs${finalAmount.toFixed(2)}`, 14, finalY + 44);
-
-    doc.save(`${billNo || "Better life bangles"}.pdf`);
+    doc.save(`${billNo || "Beauty palace Ambala"}.pdf`);
   };
 
   if (isLoading) return <p>Loading inventory...</p>;
@@ -395,7 +340,21 @@ export default function BillPage() {
             </thead>
 
             <tbody>
-              <>{console.log({ billItems })}</>
+              <>{console.log({ billItems: [...billItems]
+                .sort((a, b) => {
+                  if (!sortKey || !sortOrder) return 0;
+                  if (sortKey === "price") {
+                    return sortOrder === "asc"
+                      ? a.price - b.price
+                      : b.price - a.price;
+                  }
+                  if (sortKey === "articleNo") {
+                    return sortOrder === "asc"
+                      ? a.articleNo.localeCompare(b.articleNo)
+                      : b.articleNo.localeCompare(a.articleNo);
+                  }
+                  return 0;
+                }) })}</>
               {[...billItems]
                 .sort((a, b) => {
                   if (!sortKey || !sortOrder) return 0;
@@ -430,9 +389,9 @@ export default function BillPage() {
                         value={
                           item.articleNo
                             ? {
-                                value: item.articleNo,
-                                label: `${item.articleNo} – ₹${item.price}`,
-                              }
+                              value: item.articleNo,
+                              label: `${item.articleNo} – ₹${item.price}`,
+                            }
                             : null
                         }
                         onChange={(selected) => {
@@ -447,14 +406,23 @@ export default function BillPage() {
 
                     <td>
                       <input
+                        ref={(el) => (quantityRefs.current[index] = el)}
                         type="number"
                         value={item.quantity}
                         onChange={(e) =>
-                          handleQuantityChange(
-                            index,
-                            parseInt(e.target.value) || 0
-                          )
+                          handleQuantityChange(index, parseInt(e.target.value) || 0)
                         }
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter") {
+                            e.preventDefault();
+
+                            setBillItems((prev) => [...prev, createEmptyRow()]);
+
+                            setTimeout(() => {
+                              articleRefs.current[billItems.length]?.focus();
+                            }, 0);
+                          }
+                        }}
                       />
                     </td>
                     <td>

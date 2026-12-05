@@ -20,7 +20,9 @@ function Inventory() {
   const [updateItem] = useUpdateInventoryItemMutation();
   const [deleteItem] = useDeleteInventoryItemMutation();
 
-  const items: Item[] = data?.data || [];
+  const items: Item[] = [...(data?.data || [])].sort(
+    (a, b) => Number(a.articleNo) - Number(b.articleNo)
+  );
 
   const [form, setForm] = useState<Omit<Item, "id">>({
     articleNo: "",

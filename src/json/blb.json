@@ -1,1674 +1,2218 @@
 [
     {
-        "articleNo": "1580",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 290,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1543",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 145,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "649",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 260,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1592",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 280,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "3177",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 138,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1618",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 210,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "5288",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 165,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "6893",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 64,
-        "price": 230,
-        "pendingQty": 56
-    },
-    {
-        "articleNo": "2748",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 255,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "5287",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 145,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1562",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 122,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "3174",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 62,
-        "price": 128,
-        "pendingQty": 58
-    },
-    {
-        "articleNo": "1611",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 102,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "2847",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 135,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "805",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 105,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "3149",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 105,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1567",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 72,
-        "price": 160,
-        "pendingQty": 48
-    },
-    {
-        "articleNo": "1569",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 96,
-        "price": 125,
-        "pendingQty": 24
-    },
-    {
-        "articleNo": "2503",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 160,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1533",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 115,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1565",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 200,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1666",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 175,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "2504",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 150,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1663",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 100,
-        "price": 130,
-        "pendingQty": 20
-    },
-    {
-        "articleNo": "1672",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 230,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1604",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 50,
-        "price": 140,
-        "pendingQty": 70
-    },
-    {
-        "articleNo": "1601",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 61,
-        "price": 150,
-        "pendingQty": 59
-    },
-    {
-        "articleNo": "1552",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 66,
-        "price": 110,
-        "pendingQty": 54
-    },
-    {
-        "articleNo": "1602",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 180,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1507",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 118,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1573",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 180,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1524",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 90,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1594",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 100,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1665",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 91,
-        "price": 165,
-        "pendingQty": 29
-    },
-    {
-        "articleNo": "1674",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 260,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1606",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 61,
-        "price": 185,
-        "pendingQty": 59
-    },
-    {
-        "articleNo": "2842",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 120,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1595",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 110,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "2843",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 140,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1619",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 61,
-        "price": 300,
-        "pendingQty": 59
-    },
-    {
-        "articleNo": "1558",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 100,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1624",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 165,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "5361",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 85,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "2506",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 140,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1554",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 97,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1540",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 121,
-        "price": 83,
-        "pendingQty": 119
-    },
-    {
-        "articleNo": "689",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 123,
-        "price": 85,
-        "pendingQty": 117
-    },
-    {
-        "articleNo": "688",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 61,
-        "price": 100,
-        "pendingQty": 59
-    },
-    {
-        "articleNo": "5359",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 88,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "1534",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 120,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1617",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 210,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1626",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 165,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1608",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 200,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "5360",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 90,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "5244",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 91,
-        "price": 110,
-        "pendingQty": 89
-    },
-    {
-        "articleNo": "693",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 125,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1555",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 100,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1548",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 72,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1545",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 102,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1518",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 125,
-        "price": 88,
-        "pendingQty": 115
-    },
-    {
-        "articleNo": "1542",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 128,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1517",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 122,
-        "price": 75,
-        "pendingQty": 118
-    },
-    {
-        "articleNo": "5367",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 88,
-        "price": 100,
-        "pendingQty": 92
-    },
-    {
-        "articleNo": "3182",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 140,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1559",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 95,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1528",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 62,
-        "price": 98,
-        "pendingQty": 58
-    },
-    {
-        "articleNo": "1511",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 100,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "5366",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 121,
-        "price": 92,
-        "pendingQty": 119
-    },
-    {
-        "articleNo": "1561",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 108,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1556",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 115,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1553",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 130,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1551",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 120,
-        "price": 95,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "5364",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 82,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1519",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 62,
-        "price": 98,
-        "pendingQty": 58
-    },
-    {
-        "articleNo": "3144",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 85,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1557",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 107,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1541",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 105,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1539",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 85,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "1514",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 105,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1532",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 100,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1521",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 122,
-        "price": 75,
-        "pendingQty": 118
-    },
-    {
-        "articleNo": "1544",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 95,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "3143",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 85,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "1560",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 105,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1546",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 97,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "1538",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 85,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1537",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 78,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "3145",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 95,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "687",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 82,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "3139",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 91,
-        "price": 75,
-        "pendingQty": 89
-    },
-    {
-        "articleNo": "1506",
-        "quantity": 240,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 90,
-        "pendingQty": 240
-    },
-    {
-        "articleNo": "3140",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5811",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 80,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1599",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 152,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "694",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 140,
-        "pendingQty": 120
+        "price": 80
     },
     {
-        "articleNo": "1527",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5808",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 95,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1527",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 95,
-        "pendingQty": 180
+        "price": 72
     },
     {
-        "articleNo": "1563",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5807",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 150,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "690",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 90,
-        "pendingQty": 180
+        "price": 70
     },
     {
-        "articleNo": "5370",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5541",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 82,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1616",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 64,
-        "price": 200,
-        "pendingQty": 56
+        "price": 140
     },
     {
-        "articleNo": "5363",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5815",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 105,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "3242",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 56,
-        "price": 220,
-        "pendingQty": 64
-    },
-    {
-        "articleNo": "678",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 62,
-        "price": 240,
-        "pendingQty": 58
-    },
-    {
-        "articleNo": "2515",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 200,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1622",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 60,
-        "price": 300,
-        "pendingQty": 60
-    },
-    {
-        "articleNo": "1580",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 290,
-        "pendingQty": 120
+        "price": 75
     },
     {
-        "articleNo": "1589",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5817",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 225,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1587",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 185,
-        "pendingQty": 180
+        "price": 98
     },
     {
-        "articleNo": "1591",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5814",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 300,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1572",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 127,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "5128",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 89,
-        "price": 220,
-        "pendingQty": 91
+        "price": 70
     },
     {
-        "articleNo": "1584",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5819",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 250,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1625",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 90,
-        "price": 300,
-        "pendingQty": 90
+        "price": 85
     },
     {
-        "articleNo": "5144",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5539",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 220,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1578",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 96,
-        "price": 190,
-        "pendingQty": 84
-    },
-    {
-        "articleNo": "1621",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 93,
-        "price": 275,
-        "pendingQty": 87
-    },
-    {
-        "articleNo": "1620",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 93,
-        "price": 250,
-        "pendingQty": 87
+        "price": 115
     },
     {
-        "articleNo": "2527",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 88,
-        "price": 190,
-        "pendingQty": 92
-    },
-    {
-        "articleNo": "1588",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5538",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 220,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1574",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 60,
-        "price": 155,
-        "pendingQty": 120
+        "price": 125
     },
     {
-        "articleNo": "2519",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5540",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 250,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1590",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 320,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1586",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 280,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "5125",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 91,
-        "price": 210,
-        "pendingQty": 89
+        "price": 95
     },
     {
-        "articleNo": "1675",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5530",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 280,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "3187",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 138,
-        "pendingQty": 180
+        "price": 93
     },
     {
-        "articleNo": "2750",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5820",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 330,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1593",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 580,
-        "pendingQty": 120
+        "price": 90
     },
     {
-        "articleNo": "1671",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5533",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 244,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1596",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 91,
-        "price": 140,
-        "pendingQty": 89
-    },
-    {
-        "articleNo": "1585",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 310,
-        "pendingQty": 120
+        "price": 115
     },
     {
-        "articleNo": "1667",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5545",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 160,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1614",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 140,
-        "pendingQty": 180
+        "price": 110
     },
     {
-        "articleNo": "1612",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5544",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 126,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1628",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 92,
-        "price": 160,
-        "pendingQty": 88
-    },
-    {
-        "articleNo": "1600",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 160,
-        "pendingQty": 180
+        "price": 112
     },
     {
-        "articleNo": "1627",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5527",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 160,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "643",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 320,
-        "pendingQty": 120
+        "price": 105
     },
     {
-        "articleNo": "5284",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5549",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 145,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1609",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 122,
-        "pendingQty": 180
+        "price": 125
     },
     {
-        "articleNo": "5124",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5534",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 150,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1623",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 165,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1613",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 84,
-        "price": 130,
-        "pendingQty": 96
+        "price": 118
     },
     {
-        "articleNo": "1673",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5683",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 225,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "1605",
-        "quantity": 120,
-        "type": "",
-        "dispatchedQty": 84,
-        "price": 160,
-        "pendingQty": 36
-    },
-    {
-        "articleNo": "1664",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 52,
-        "price": 155,
-        "pendingQty": 128
-    },
-    {
-        "articleNo": "1568",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 135,
-        "pendingQty": 120
+        "price": 138
     },
     {
-        "articleNo": "2841",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5548",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 110,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1610",
-        "quantity": 180,
-        "type": "",
-        "dispatchedQty": 90,
-        "price": 125,
-        "pendingQty": 90
-    },
-    {
-        "articleNo": "1629",
-        "quantity": 180,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 91,
-        "price": 170,
-        "pendingQty": 89
+        "price": 100
     },
     {
-        "articleNo": "1598",
-        "quantity": 180,
-        "type": "",
+        "articleNo": "5532",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 120,
-        "pendingQty": 180
-    },
-    {
-        "articleNo": "1632",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 360,
-        "pendingQty": 120
+        "price": 102
     },
     {
-        "articleNo": "2557",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5687",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 360,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "2561",
-        "quantity": 120,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 450,
-        "pendingQty": 120
+        "price": 138
     },
     {
-        "articleNo": "2856",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5812",
+        "quantity": 600,
         "dispatchedQty": 0,
-        "price": 490,
-        "pendingQty": 120
-    },
-    {
-        "articleNo": "2839",
-        "quantity": 15,
+        "pendingQty": 600,
         "type": "",
-        "dispatchedQty": 0,
-        "price": 780,
-        "pendingQty": 15
+        "price": 65
     },
     {
-        "articleNo": "2689",
+        "articleNo": "5719",
         "quantity": 24,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 300,
-        "pendingQty": 24
+        "pendingQty": 24,
+        "type": "",
+        "price": 1150
     },
     {
-        "articleNo": "1646",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5603",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 535,
-        "pendingQty": 120
+        "pendingQty": 360,
+        "type": "",
+        "price": 195
     },
     {
-        "articleNo": "2713",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5588",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 900,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 175
     },
     {
-        "articleNo": "2657",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5605",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 650,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 170
     },
     {
-        "articleNo": "2545",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5742",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 340,
-        "pendingQty": 120
+        "pendingQty": 480,
+        "type": "",
+        "price": 130
     },
     {
-        "articleNo": "1641",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5601",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 500,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 160
     },
     {
-        "articleNo": "2857",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5579",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 540,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 190
     },
     {
-        "articleNo": "1669",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5581",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 385,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 140
     },
     {
-        "articleNo": "1668",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5580",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 310,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 135
     },
     {
-        "articleNo": "1631",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5832",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 330,
-        "pendingQty": 120
+        "pendingQty": 480,
+        "type": "",
+        "price": 145
     },
     {
-        "articleNo": "1635",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5841",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 535,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 165
     },
     {
-        "articleNo": "1647",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5585",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 600,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 145
     },
     {
-        "articleNo": "1650",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5583",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 550,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 180
     },
     {
-        "articleNo": "2837",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5567",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 620,
-        "pendingQty": 15
+        "pendingQty": 360,
+        "type": "",
+        "price": 265
     },
     {
-        "articleNo": "1645",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5577",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 650,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 165
     },
     {
-        "articleNo": "1679",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5844",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 650,
-        "pendingQty": 15
+        "pendingQty": 360,
+        "type": "",
+        "price": 200
     },
     {
-        "articleNo": "1678",
-        "quantity": 6,
-        "type": "",
+        "articleNo": "5608",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 550,
-        "pendingQty": 6
+        "pendingQty": 360,
+        "type": "",
+        "price": 290
     },
     {
-        "articleNo": "1676",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5827",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 550,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 135
     },
     {
-        "articleNo": "1637",
-        "quantity": 25,
-        "type": "",
+        "articleNo": "5834",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 430,
-        "pendingQty": 25
+        "pendingQty": 360,
+        "type": "",
+        "price": 153
     },
     {
-        "articleNo": "2655",
-        "quantity": 120,
-        "type": "",
+        "articleNo": "5592",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 650,
-        "pendingQty": 120
+        "pendingQty": 480,
+        "type": "",
+        "price": 195
     },
     {
-        "articleNo": "1643",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5606",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 410,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 200
     },
     {
-        "articleNo": "1643",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5688",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 410,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 110
     },
     {
-        "articleNo": "1634",
-        "quantity": 24,
-        "type": "",
+        "articleNo": "5595",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 360,
-        "pendingQty": 24
+        "pendingQty": 480,
+        "type": "",
+        "price": 180
     },
     {
-        "articleNo": "1680",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5586",
+        "quantity": 240,
         "dispatchedQty": 0,
-        "price": 620,
-        "pendingQty": 15
+        "pendingQty": 240,
+        "type": "",
+        "price": 300
     },
     {
-        "articleNo": "2649",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5836",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 500,
-        "pendingQty": 15
+        "pendingQty": 360,
+        "type": "",
+        "price": 155
     },
     {
-        "articleNo": "1693",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5597",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 450,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 170
     },
     {
-        "articleNo": "1691",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5602",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 425,
-        "pendingQty": 15
+        "pendingQty": 360,
+        "type": "",
+        "price": 155
     },
     {
-        "articleNo": "1695",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5831",
+        "quantity": 240,
         "dispatchedQty": 0,
-        "price": 680,
-        "pendingQty": 15
+        "pendingQty": 240,
+        "type": "",
+        "price": 155
     },
     {
-        "articleNo": "1651",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5833",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 650,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 127
     },
     {
-        "articleNo": "1704",
-        "quantity": 24,
-        "type": "",
+        "articleNo": "5571",
+        "quantity": 240,
         "dispatchedQty": 0,
-        "price": 400,
-        "pendingQty": 24
+        "pendingQty": 240,
+        "type": "",
+        "price": 250
     },
     {
-        "articleNo": "1705",
-        "quantity": 24,
-        "type": "",
+        "articleNo": "5843",
+        "quantity": 360,
         "dispatchedQty": 0,
-        "price": 600,
-        "pendingQty": 24
+        "pendingQty": 360,
+        "type": "",
+        "price": 175
     },
     {
-        "articleNo": "1709",
-        "quantity": 24,
-        "type": "",
+        "articleNo": "5574",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 700,
-        "pendingQty": 24
+        "pendingQty": 480,
+        "type": "",
+        "price": 215
     },
     {
-        "articleNo": "1706",
-        "quantity": 24,
-        "type": "",
+        "articleNo": "5582",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 680,
-        "pendingQty": 24
+        "pendingQty": 480,
+        "type": "",
+        "price": 225
     },
     {
-        "articleNo": "1711",
+        "articleNo": "5865",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 170
+    },
+    {
+        "articleNo": "5630",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 275
+    },
+    {
+        "articleNo": "5845",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 285
+    },
+    {
+        "articleNo": "5573",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 205
+    },
+    {
+        "articleNo": "5570",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 260
+    },
+    {
+        "articleNo": "5826",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 127
+    },
+    {
+        "articleNo": "5590",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 220
+    },
+    {
+        "articleNo": "5575",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5596",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 215
+    },
+    {
+        "articleNo": "5824",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 122
+    },
+    {
+        "articleNo": "5524",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5740",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 170
+    },
+    {
+        "articleNo": "5739",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5748",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 170
+    },
+    {
+        "articleNo": "5738",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 195
+    },
+    {
+        "articleNo": "5741",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 160
+    },
+    {
+        "articleNo": "5744",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 185
+    },
+    {
+        "articleNo": "5747",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 200
+    },
+    {
+        "articleNo": "5749",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 195
+    },
+    {
+        "articleNo": "5763",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5846",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 165
+    },
+    {
+        "articleNo": "5550",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5568",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5572",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 180
+    },
+    {
+        "articleNo": "5587",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 205
+    },
+    {
+        "articleNo": "5599",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5835",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5576",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 155
+    },
+    {
+        "articleNo": "5635",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 290
+    },
+    {
+        "articleNo": "5612",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 260
+    },
+    {
+        "articleNo": "5611",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5624",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5713",
+        "quantity": 60,
+        "dispatchedQty": 0,
+        "pendingQty": 60,
+        "type": "",
+        "price": 380
+    },
+    {
+        "articleNo": "5711",
+        "quantity": 72,
+        "dispatchedQty": 0,
+        "pendingQty": 72,
+        "type": "",
+        "price": 430
+    },
+    {
+        "articleNo": "5709",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5710",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 270
+    },
+    {
+        "articleNo": "5714",
+        "quantity": 72,
+        "dispatchedQty": 0,
+        "pendingQty": 72,
+        "type": "",
+        "price": 330
+    },
+    {
+        "articleNo": "5829",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 147
+    },
+    {
+        "articleNo": "5794",
+        "quantity": 36,
+        "dispatchedQty": 0,
+        "pendingQty": 36,
+        "type": "",
+        "price": 410
+    },
+    {
+        "articleNo": "5716",
         "quantity": 12,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 1100,
-        "pendingQty": 12
+        "pendingQty": 12,
+        "type": "",
+        "price": 960
     },
     {
-        "articleNo": "1655",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5715",
+        "quantity": 12,
         "dispatchedQty": 0,
-        "price": 700,
-        "pendingQty": 15
+        "pendingQty": 12,
+        "type": "",
+        "price": 425
     },
     {
-        "articleNo": "1696",
+        "articleNo": "5850",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5627",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 320
+    },
+    {
+        "articleNo": "5792",
         "quantity": 24,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 520,
-        "pendingQty": 24
+        "pendingQty": 24,
+        "type": "",
+        "price": 430
     },
     {
-        "articleNo": "1689",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5634",
+        "quantity": 120,
         "dispatchedQty": 0,
-        "price": 890,
-        "pendingQty": 15
+        "pendingQty": 120,
+        "type": "",
+        "price": 240
     },
     {
-        "articleNo": "1686",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5598",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 680,
-        "pendingQty": 15
+        "pendingQty": 480,
+        "type": "",
+        "price": 142
     },
     {
-        "articleNo": "2762",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5764",
+        "quantity": 120,
         "dispatchedQty": 0,
-        "price": 675,
-        "pendingQty": 15
+        "pendingQty": 120,
+        "type": "",
+        "price": 285
     },
     {
-        "articleNo": "1657",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5765",
+        "quantity": 120,
         "dispatchedQty": 0,
-        "price": 800,
-        "pendingQty": 15
+        "pendingQty": 120,
+        "type": "",
+        "price": 315
     },
     {
-        "articleNo": "1662",
-        "quantity": 15,
-        "type": "",
+        "articleNo": "5790",
+        "quantity": 240,
         "dispatchedQty": 0,
-        "price": 1100,
-        "pendingQty": 15
+        "pendingQty": 240,
+        "type": "",
+        "price": 260
     },
     {
-        "articleNo": "1642",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5866",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 400,
-        "pendingQty": 50
+        "pendingQty": 480,
+        "type": "",
+        "price": 180
     },
     {
-        "articleNo": "2774",
-        "quantity": 50,
-        "type": "",
+        "articleNo": "5734",
+        "quantity": 60,
         "dispatchedQty": 0,
-        "price": 370,
-        "pendingQty": 50
+        "pendingQty": 60,
+        "type": "",
+        "price": 340
     },
     {
-        "articleNo": "1648",
+        "articleNo": "5882",
         "quantity": 24,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 800,
-        "pendingQty": 24
+        "pendingQty": 24,
+        "type": "",
+        "price": 450
     },
     {
-        "articleNo": "2774",
+        "articleNo": "5802",
         "quantity": 24,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 370,
-        "pendingQty": 24
+        "pendingQty": 24,
+        "type": "",
+        "price": 380
     },
     {
-        "articleNo": "1707",
-        "quantity": 15,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 750,
-        "pendingQty": 15
-    },
-    {
-        "articleNo": "1714",
-        "quantity": 36,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 320,
-        "pendingQty": 36
-    },
-    {
-        "articleNo": "1720",
-        "quantity": 36,
-        "type": "",
-        "dispatchedQty": 0,
-        "price": 300,
-        "pendingQty": 36
-    },
-    {
-        "articleNo": "1723",
+        "articleNo": "5803",
         "quantity": 24,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 480,
-        "pendingQty": 24
+        "pendingQty": 24,
+        "type": "",
+        "price": 325
     },
     {
-        "articleNo": "1718",
-        "quantity": 36,
-        "type": "",
+        "articleNo": "5800",
+        "quantity": 24,
         "dispatchedQty": 0,
-        "price": 270,
-        "pendingQty": 36
+        "pendingQty": 24,
+        "type": "",
+        "price": 325
     },
     {
-        "articleNo": "1716",
-        "quantity": 36,
-        "type": "",
+        "articleNo": "5837",
+        "quantity": 480,
         "dispatchedQty": 0,
-        "price": 300,
-        "pendingQty": 36
+        "pendingQty": 480,
+        "type": "",
+        "price": 150
     },
     {
-        "articleNo": "1713",
-        "quantity": 36,
-        "type": "",
+        "articleNo": "5799",
+        "quantity": 24,
         "dispatchedQty": 0,
-        "price": 210,
-        "pendingQty": 36
+        "pendingQty": 24,
+        "type": "",
+        "price": 310
     },
     {
-        "articleNo": "1715",
+        "articleNo": "5736",
         "quantity": 36,
-        "type": "",
         "dispatchedQty": 0,
-        "price": 440,
-        "pendingQty": 36
+        "pendingQty": 36,
+        "type": "",
+        "price": 390
+    },
+    {
+        "articleNo": "5880",
+        "quantity": 48,
+        "dispatchedQty": 0,
+        "pendingQty": 48,
+        "type": "",
+        "price": 260
+    },
+    {
+        "articleNo": "5881",
+        "quantity": 48,
+        "dispatchedQty": 0,
+        "pendingQty": 48,
+        "type": "",
+        "price": 370
+    },
+    {
+        "articleNo": "5801",
+        "quantity": 60,
+        "dispatchedQty": 0,
+        "pendingQty": 60,
+        "type": "",
+        "price": 250
+    },
+    {
+        "articleNo": "5871",
+        "quantity": 48,
+        "dispatchedQty": 0,
+        "pendingQty": 48,
+        "type": "",
+        "price": 290
+    },
+    {
+        "articleNo": "5875",
+        "quantity": 48,
+        "dispatchedQty": 0,
+        "pendingQty": 48,
+        "type": "",
+        "price": 320
+    },
+    {
+        "articleNo": "5732",
+        "quantity": 60,
+        "dispatchedQty": 0,
+        "pendingQty": 60,
+        "type": "",
+        "price": 470
+    },
+    {
+        "articleNo": "5737",
+        "quantity": 60,
+        "dispatchedQty": 0,
+        "pendingQty": 60,
+        "type": "",
+        "price": 370
+    },
+    {
+        "articleNo": "5729",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 195
+    },
+    {
+        "articleNo": "5874",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5877",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5730",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 210
+    },
+    {
+        "articleNo": "5876",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 260
+    },
+    {
+        "articleNo": "5879",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 350
+    },
+    {
+        "articleNo": "5735",
+        "quantity": 36,
+        "dispatchedQty": 0,
+        "pendingQty": 36,
+        "type": "",
+        "price": 415
+    },
+    {
+        "articleNo": "5838",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5569",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 240
+    },
+    {
+        "articleNo": "5728",
+        "quantity": 48,
+        "dispatchedQty": 0,
+        "pendingQty": 48,
+        "type": "",
+        "price": 380
+    },
+    {
+        "articleNo": "5873",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 550
+    },
+    {
+        "articleNo": "5593",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 170
+    },
+    {
+        "articleNo": "5626",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 245
+    },
+    {
+        "articleNo": "5733",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 410
+    },
+    {
+        "articleNo": "5589",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 155
+    },
+    {
+        "articleNo": "5578",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 160
+    },
+    {
+        "articleNo": "5848",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 135
+    },
+    {
+        "articleNo": "5849",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5847",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 123
+    },
+    {
+        "articleNo": "5625",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 360
+    },
+    {
+        "articleNo": "5867",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 250
+    },
+    {
+        "articleNo": "5830",
+        "quantity": 360,
+        "dispatchedQty": 0,
+        "pendingQty": 360,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5750",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 180
+    },
+    {
+        "articleNo": "5818",
+        "quantity": 480,
+        "dispatchedQty": 0,
+        "pendingQty": 480,
+        "type": "",
+        "price": 105
+    },
+    {
+        "articleNo": "5633",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 260
+    },
+    {
+        "articleNo": "5553",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 195
+    },
+    {
+        "articleNo": "5600",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5868",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 225
+    },
+    {
+        "articleNo": "5864",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 175
+    },
+    {
+        "articleNo": "5515",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 165
+    },
+    {
+        "articleNo": "5514",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 152
+    },
+    {
+        "articleNo": "5618",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5565",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 185
+    },
+    {
+        "articleNo": "5564",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 280
+    },
+    {
+        "articleNo": "5560",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 205
+    },
+    {
+        "articleNo": "5554",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 242
+    },
+    {
+        "articleNo": "5555",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 255
+    },
+    {
+        "articleNo": "5552",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 240
+    },
+    {
+        "articleNo": "5620",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 350
+    },
+    {
+        "articleNo": "5619",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5839",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 142
+    },
+    {
+        "articleNo": "5551",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 200
+    },
+    {
+        "articleNo": "5615",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 195
+    },
+    {
+        "articleNo": "5623",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 345
+    },
+    {
+        "articleNo": "5557",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 180
+    },
+    {
+        "articleNo": "5621",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 210
+    },
+    {
+        "articleNo": "5616",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5851",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 155
+    },
+    {
+        "articleNo": "5852",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5556",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 200
+    },
+    {
+        "articleNo": "5561",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 235
+    },
+    {
+        "articleNo": "5507",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 130
+    },
+    {
+        "articleNo": "5511",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 135
+    },
+    {
+        "articleNo": "5506",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 125
+    },
+    {
+        "articleNo": "5547",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 122
+    },
+    {
+        "articleNo": "5508",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 127
+    },
+    {
+        "articleNo": "5510",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 128
+    },
+    {
+        "articleNo": "5509",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 120
+    },
+    {
+        "articleNo": "5513",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 128
+    },
+    {
+        "articleNo": "5512",
+        "quantity": 240,
+        "dispatchedQty": 0,
+        "pendingQty": 240,
+        "type": "",
+        "price": 142
+    },
+    {
+        "articleNo": "5559",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 215
+    },
+    {
+        "articleNo": "5840",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 145
+    },
+    {
+        "articleNo": "5828",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 160
+    },
+    {
+        "articleNo": "5562",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5558",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 160
+    },
+    {
+        "articleNo": "5505",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 120
+    },
+    {
+        "articleNo": "5613",
+        "quantity": 120,
+        "dispatchedQty": 0,
+        "pendingQty": 120,
+        "type": "",
+        "price": 470
+    },
+    {
+        "articleNo": "5613",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 470
+    },
+    {
+        "articleNo": "5636",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5842",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5604",
+        "quantity": 180,
+        "dispatchedQty": 0,
+        "pendingQty": 180,
+        "type": "",
+        "price": 190
+    },
+    {
+        "articleNo": "5806",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 1200
+    },
+    {
+        "articleNo": "5810",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 85
+    },
+    {
+        "articleNo": "5743",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 125
+    },
+    {
+        "articleNo": "5535",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 150
+    },
+    {
+        "articleNo": "5517",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 73
+    },
+    {
+        "articleNo": "5518",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 73
+    },
+    {
+        "articleNo": "5528",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 110
+    },
+    {
+        "articleNo": "5809",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 75
+    },
+    {
+        "articleNo": "5813",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 80
+    },
+    {
+        "articleNo": "5816",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 78
+    },
+    {
+        "articleNo": "5537",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 135
+    },
+    {
+        "articleNo": "5821",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 90
+    },
+    {
+        "articleNo": "5823",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 82
+    },
+    {
+        "articleNo": "5526",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 120
+    },
+    {
+        "articleNo": "5542",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 98
+    },
+    {
+        "articleNo": "5521",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 115
+    },
+    {
+        "articleNo": "5536",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 105
+    },
+    {
+        "articleNo": "5682",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 135
+    },
+    {
+        "articleNo": "5686",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 200
+    },
+    {
+        "articleNo": "5822",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 87
+    },
+    {
+        "articleNo": "5546",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 120
+    },
+    {
+        "articleNo": "5745",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 100
+    },
+    {
+        "articleNo": "5529",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 105
+    },
+    {
+        "articleNo": "5520",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 140
+    },
+    {
+        "articleNo": "5685",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 225
+    },
+    {
+        "articleNo": "5516",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 125
+    },
+    {
+        "articleNo": "5684",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 155
+    },
+    {
+        "articleNo": "5519",
+        "quantity": 600,
+        "dispatchedQty": 0,
+        "pendingQty": 600,
+        "type": "",
+        "price": 130
+    },
+    {
+        "articleNo": "5854",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 370
+    },
+    {
+        "articleNo": "5855",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5654",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 350
+    },
+    {
+        "articleNo": "5670",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 380
+    },
+    {
+        "articleNo": "5656",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 710
+    },
+    {
+        "articleNo": "5650",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 525
+    },
+    {
+        "articleNo": "5668",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 790
+    },
+    {
+        "articleNo": "5698",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 730
+    },
+    {
+        "articleNo": "5706",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 525
+    },
+    {
+        "articleNo": "5693",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 675
+    },
+    {
+        "articleNo": "5695",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 540
+    },
+    {
+        "articleNo": "5680",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 800
+    },
+    {
+        "articleNo": "5678",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 880
+    },
+    {
+        "articleNo": "5673",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 925
+    },
+    {
+        "articleNo": "5679",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 730
+    },
+    {
+        "articleNo": "5707",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 800
+    },
+    {
+        "articleNo": "5708",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 820
+    },
+    {
+        "articleNo": "5692",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 600
+    },
+    {
+        "articleNo": "5705",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 550
+    },
+    {
+        "articleNo": "5638",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5671",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 590
+    },
+    {
+        "articleNo": "5699",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 375
+    },
+    {
+        "articleNo": "5651",
+        "quantity": 36,
+        "dispatchedQty": 0,
+        "pendingQty": 36,
+        "type": "",
+        "price": 300
+    },
+    {
+        "articleNo": "5662",
+        "quantity": 36,
+        "dispatchedQty": 0,
+        "pendingQty": 36,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5659",
+        "quantity": 36,
+        "dispatchedQty": 0,
+        "pendingQty": 36,
+        "type": "",
+        "price": 380
+    },
+    {
+        "articleNo": "5648",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 800
+    },
+    {
+        "articleNo": "5647",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 580
+    },
+    {
+        "articleNo": "5853",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 435
+    },
+    {
+        "articleNo": "5669",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 530
+    },
+    {
+        "articleNo": "5663",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 850
+    },
+    {
+        "articleNo": "5661",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 570
+    },
+    {
+        "articleNo": "5869",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 410
+    },
+    {
+        "articleNo": "5646",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 480
+    },
+    {
+        "articleNo": "5665",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 400
+    },
+    {
+        "articleNo": "5658",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 480
+    },
+    {
+        "articleNo": "5641",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 560
+    },
+    {
+        "articleNo": "5639",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 390
+    },
+    {
+        "articleNo": "5655",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 450
+    },
+    {
+        "articleNo": "5660",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 550
+    },
+    {
+        "articleNo": "5664",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 715
+    },
+    {
+        "articleNo": "5652",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 520
+    },
+    {
+        "articleNo": "5644",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 675
+    },
+    {
+        "articleNo": "5677",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 675
+    },
+    {
+        "articleNo": "5642",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 650
+    },
+    {
+        "articleNo": "5657",
+        "quantity": 6,
+        "dispatchedQty": 0,
+        "pendingQty": 6,
+        "type": "",
+        "price": 1000
+    },
+    {
+        "articleNo": "5653",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 500
+    },
+    {
+        "articleNo": "5640",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 415
+    },
+    {
+        "articleNo": "5856",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 410
+    },
+    {
+        "articleNo": "5645",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 780
+    },
+    {
+        "articleNo": "5643",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 690
+    },
+    {
+        "articleNo": "5862",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 740
+    },
+    {
+        "articleNo": "5861",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 640
+    },
+    {
+        "articleNo": "5860",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 650
+    },
+    {
+        "articleNo": "5863",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 625
+    },
+    {
+        "articleNo": "5859",
+        "quantity": 12,
+        "dispatchedQty": 0,
+        "pendingQty": 12,
+        "type": "",
+        "price": 410
+    },
+    {
+        "articleNo": "5870",
+        "quantity": 24,
+        "dispatchedQty": 0,
+        "pendingQty": 24,
+        "type": "",
+        "price": 415
     }
 ]
